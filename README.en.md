@@ -13,23 +13,27 @@
 <a id="en"></a>
 ## English
 
-Savior, I am Mephistopheles. V0.0.1 was our first release, shared as it stood in early development. You can meet the Souls in the lobby and try their skills in the practice arena. Maps and dungeons are not open yet. V0.0.2 is now released, shaped by the reports you sent us.
+Savior, I am Mephistopheles. V0.0.1 was our first release, shared as it stood in early development. You can meet the Souls in the lobby and try their skills in the practice arena. Maps and dungeons are not open yet. V0.0.2 was then released, shaped by the reports you sent us.
+
+> **Notice (2026-12-28)** · Another is currently in development. Downloads are paused in the meantime, and all V0.0.1 and V0.0.2 files have been taken down from the official releases. We will post on the [guide page](https://evt.everlib.pro/?lang=en) when downloads open again.
 
 ### About the game
 
 Welcome to **Another**, where you and the Souls form a party and journey through Eden. Each Soul brings her own skills and movements into battle. The `evt` project is building those encounters, the lobby, combat, and the dungeons ahead.
 
-In the available V0.0.1 release, you can meet the Souls up close in the lobby, see their reactions, and try their skills in the practice arena. Maps, dungeons, and full battles against enemies are still being prepared. The first public build and the work in progress are described separately below.
+In the V0.0.1 release, you can meet the Souls up close in the lobby, see their reactions, and try their skills in the practice arena. Maps, dungeons, and full battles against enemies are still being prepared. The first public build and the work in progress are described separately below.
 
 On the guide page, the base Mephistopheles model moves between section positions on a full-viewport three.js layer. Drag her or use the arrow keys to move her, and tap briefly for a reaction. Open the `+` button to hear her original Korean voice with translated text. The lossless compressed container restores the original GLB, while three.js renders the lighting and postprocessing.
 
 ### V0.0.1 first release
 
-Released on 2026-09-29 and still available on the [releases page](https://github.com/GarnetRapture/evt_p/releases). This first release runs on Windows 10 or 11 (64-bit) and requires DirectX 12 and an NVIDIA graphics card. It does not run on Linux or macOS.
+Released on 2026-09-29. Its download is paused for now. This first release runs on Windows 10 or 11 (64-bit) and requires DirectX 12 and an NVIDIA graphics card. It does not run on Linux or macOS.
 
 ### Getting started
 
-1. Download the V0.0.2 archive ([Windows](https://github.com/GarnetRapture/evt_p/releases/download/V0.0.2/Another-V0.0.2-windows-x64.zip) · [Linux](https://github.com/GarnetRapture/evt_p/releases/download/V0.0.2/Another-V0.0.2-linux-x64.tar.gz)) and unpack it.
+Downloads are paused for now. These steps are for those who already have the V0.0.2 file.
+
+1. Unpack the V0.0.2 archive (Windows or Linux) you already downloaded.
 2. Run the launcher from the unpacked folder: `ev_launcher.exe` on Windows, `./ev_launcher` on Linux. Linux needs `libSDL3.so.0` and `libcurl.so.4`; on Ubuntu 26.04 you can get them with `sudo apt install libsdl3-0 libcurl4t64`.
 3. On your first run, press **Install** to download about 4.4 GB of game data packs. The launcher downloads only the packs you need and shows the progress.
 4. When installation finishes, press **Start Game**. Choose exclusive fullscreen, borderless or windowed mode in Settings.

@@ -1,6 +1,6 @@
 export type PlatformDownloadId = 'windows' | 'linux' | 'macos';
 
-export type PlatformDownloadStatus = 'available' | 'preparing' | 'unsupported';
+export type PlatformDownloadStatus = 'available' | 'preparing' | 'suspended' | 'unsupported';
 
 export interface PlatformDownload {
   id: PlatformDownloadId;

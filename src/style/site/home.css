@@ -909,7 +909,7 @@
   color: var(--site-text-soft);
 }
 
-.site-download-card[data-status='preparing'] .site-download-card-status {
+.site-download-card:is([data-status='preparing'], [data-status='suspended']) .site-download-card-status {
   color: var(--site-warm-deep);
   font-weight: 800;
 }

@@ -15,21 +15,25 @@
 
 救世主您好，我是 Mephistopheles。V0.0.1 是我们在开发初期如实公开的第一个版本。您可以在大厅与精灵见面，也可以在练习场尝试她们的技能；地图和地下城尚未开放。我们已根据大家的反馈发布 V0.0.2。
 
+> **公告（2026-12-28）** · Another 目前正在开发中。开发期间暂停下载，正式发布页面上的 V0.0.1 与 V0.0.2 文件已全部撤下。重新开放时会在[介绍页面](https://evt.everlib.pro)通知大家。
+
 ### 游戏介绍
 
 欢迎来到 **Another**。您将与精灵组成队伍，一同踏上穿行伊甸的旅程。每位精灵都有自己的技能与动作，也会为战斗带来不同的体验。`evt` 项目正在制作这些相遇、大厅、战斗以及今后的地下城。
 
-目前可下载的 V0.0.1 中，您可以在大厅近距离认识精灵、观察她们的反应，并在练习场试用技能。地图、地下城和与敌人的完整战斗仍在准备中。下文将首次公开版本与正在开发的内容分开说明。
+在 V0.0.1 中，您可以在大厅近距离认识精灵、观察她们的反应，并在练习场试用技能。地图、地下城和与敌人的完整战斗仍在准备中。下文将首次公开版本与正在开发的内容分开说明。
 
 在介绍页面中，初始形态的 Mephistopheles 会在覆盖整个浏览器的 three.js 图层上随章节移动并提供指引。您可以拖动角色或用方向键移动，轻触角色会触发反应。打开 `+` 按钮，可以听原版韩语语音并阅读台词。无损压缩容器会还原原始 GLB，光照与后期处理由 three.js 呈现。
 
 ### V0.0.1 首次公开版本
 
-发布于 2026-09-29，仍可在[发布页面](https://github.com/GarnetRapture/evt_p/releases)下载。这个最初版本只能在 Windows 10 或 11（64 位）上运行，需要 DirectX 12 和 NVIDIA 显卡；Linux 与 macOS 暂不支持。
+发布于 2026-09-29，目前暂停下载。这个最初版本只能在 Windows 10 或 11（64 位）上运行，需要 DirectX 12 和 NVIDIA 显卡；Linux 与 macOS 暂不支持。
 
 ### 开始游戏
 
-1. 下载 V0.0.2 压缩包（[Windows](https://github.com/GarnetRapture/evt_p/releases/download/V0.0.2/Another-V0.0.2-windows-x64.zip) · [Linux](https://github.com/GarnetRapture/evt_p/releases/download/V0.0.2/Another-V0.0.2-linux-x64.tar.gz)）并解压。
+目前暂停下载。以下步骤适用于已经下载 V0.0.2 文件的玩家。
+
+1. 解压已下载的 V0.0.2 压缩包（Windows 或 Linux）。
 2. 在解压后的文件夹中运行启动器：Windows 为 `ev_launcher.exe`，Linux 为 `./ev_launcher`。Linux 需要 `libSDL3.so.0` 和 `libcurl.so.4`，在 Ubuntu 26.04 上可用 `sudo apt install libsdl3-0 libcurl4t64` 安装。
 3. 首次运行时，请点击 **설치（安装）** 按钮，下载约 4.4 GB 的游戏数据包。启动器只下载需要的包并显示进度。
 4. 安装完成后，点击 **게임 시작（开始游戏）**。可以在设置中选择独占全屏、无边框或窗口模式。

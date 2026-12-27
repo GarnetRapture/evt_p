@@ -6,11 +6,13 @@
 
 *구원자와 정령이 함께하는 파티 던전 게임*
 
-[![version](https://img.shields.io/badge/download-V0.0.2-863bff?style=flat-square)](https://github.com/GarnetRapture/evt_p/releases/tag/V0.0.2)
+[![download](https://img.shields.io/badge/download-paused-863bff?style=flat-square)](https://github.com/GarnetRapture/evt_p/releases)
 [![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4?style=flat-square)](#ko-requirements)
 [![page](https://img.shields.io/badge/page-evt.everlib.pro-47bfff?style=flat-square)](https://evt.everlib.pro)
 
-**[안내 페이지](https://evt.everlib.pro)** · **[V0.0.2 내려받기(Windows)](https://github.com/GarnetRapture/evt_p/releases/download/V0.0.2/Another-V0.0.2-windows-x64.zip)** · **[V0.0.2 내려받기(Linux)](https://github.com/GarnetRapture/evt_p/releases/download/V0.0.2/Another-V0.0.2-linux-x64.tar.gz)**
+**[안내 페이지](https://evt.everlib.pro)**
+
+**Another는 지금 개발 중이며, 다운로드를 잠시 중단했습니다.**
 
 [한국어](#ko) · [English](README.en.md) · [简体中文](README.zh.md)
 
@@ -23,21 +25,25 @@
 
 구원자님, 메피스토펠레스입니다. V0.0.1은 개발 초기의 모습을 그대로 공개한 첫 버전이에요. 로비에서 정령을 만나고 연습장에서 기술을 써 보실 수 있지만, 맵과 던전은 아직 열리지 않았습니다. 보내주신 의견을 바탕으로 V0.0.2를 공개했습니다.
 
+> **공지 (2026-12-28)** · Another는 지금 개발 중입니다. 개발하는 동안 다운로드를 잠시 중단하며, 공식 릴리즈에 올렸던 V0.0.1과 V0.0.2의 배포 파일을 모두 내렸습니다. 다시 열면 [안내 페이지](https://evt.everlib.pro)에 알려 드리겠습니다.
+
 ### 게임 소개
 
 구원자님과 정령들이 함께 파티를 꾸려 에덴을 걸어가는 게임, **Another**에 오신 것을 환영합니다. 정령마다 가진 기술과 움직임이 달라서, 누구와 함께하느냐에 따라 전투의 모습도 달라집니다. `evt` 프로젝트는 이 만남과 전투, 로비와 앞으로 이어질 던전의 여정을 만들고 있습니다.
 
-지금 공개된 V0.0.1에서는 로비에서 정령의 모습을 가까이 보고 반응을 살펴볼 수 있습니다. 연습장에서는 정령의 기술을 직접 써 보실 수 있어요. 맵과 던전, 적과의 본격적인 전투는 아직 준비 중입니다. 처음 공개한 모습과 지금 개발하는 내용을 혼동하지 않도록 아래에 각각 적어 두었습니다. 제가 차례로 안내해 드릴게요.
+V0.0.1에서는 로비에서 정령의 모습을 가까이 보고 반응을 살펴볼 수 있습니다. 연습장에서는 정령의 기술을 직접 써 보실 수 있어요. 맵과 던전, 적과의 본격적인 전투는 아직 준비 중입니다. 처음 공개한 모습과 지금 개발하는 내용을 혼동하지 않도록 아래에 각각 적어 두었습니다. 제가 차례로 안내해 드릴게요.
 
 안내 페이지에서는 기본형 메피스토펠레스가 브라우저 전체 화면의 three.js 레이어에서 구역마다 자리를 옮기며 안내합니다. 캐릭터를 드래그하거나 방향키로 옮기고, 짧게 터치해 반응을 볼 수 있어요. `+` 버튼을 열면 원본 한국어 음성과 대사를 들을 수 있습니다. 모델은 원본 GLB를 그대로 복원하는 무손실 압축본이며, 화면 색감과 빛 표현은 three.js 후처리로 표시합니다.
 
 ### V0.0.1 첫 공개본
 
-2026-09-29에 공개했고 지금도 [릴리즈 페이지](https://github.com/GarnetRapture/evt_p/releases)에서 받을 수 있습니다. Windows 10·11(64비트)에서 실행되며, 이 첫 배포본은 DirectX 12와 NVIDIA 그래픽카드가 필요합니다. Linux와 macOS에서는 실행되지 않습니다.
+2026-09-29에 공개했고 지금은 다운로드를 잠시 중단했습니다. Windows 10·11(64비트)에서 실행되며, 이 첫 배포본은 DirectX 12와 NVIDIA 그래픽카드가 필요합니다. Linux와 macOS에서는 실행되지 않습니다.
 
 ### 시작 안내
 
-1. V0.0.2 압축 파일([Windows](https://github.com/GarnetRapture/evt_p/releases/download/V0.0.2/Another-V0.0.2-windows-x64.zip) · [Linux](https://github.com/GarnetRapture/evt_p/releases/download/V0.0.2/Another-V0.0.2-linux-x64.tar.gz))을 받아 압축을 풀어 주세요.
+지금은 다운로드를 잠시 중단했습니다. 아래 순서는 V0.0.2 파일을 이미 받아 두신 분을 위한 안내입니다.
+
+1. 받아 두신 V0.0.2 압축 파일(Windows·Linux)의 압축을 풀어 주세요.
 2. 폴더 안의 런처를 실행해 주세요. Windows는 `ev_launcher.exe`, Linux는 `./ev_launcher`입니다. Linux에서는 `libSDL3.so.0`과 `libcurl.so.4`가 필요하며, Ubuntu 26.04라면 `sudo apt install libsdl3-0 libcurl4t64`로 준비할 수 있습니다.
 3. 처음에는 **설치** 버튼을 눌러 게임 데이터 팩(약 4.4 GB)을 받아 주세요. 런처가 필요한 팩만 받으며 진행 상황을 보여 줍니다.
 4. 설치가 끝나면 **게임 시작**을 눌러 주세요. 화면 모드(전용 전체화면·테두리 없음·창 모드)는 환경설정에서 고를 수 있습니다.
@@ -90,23 +96,27 @@ V0.0.2의 동작을 검증해 공개한 뒤에도 새로운 문제를 발견하�
 <a id="en"></a>
 ## English
 
-Savior, I am Mephistopheles. V0.0.1 was our first release, shared as it stood in early development. You can meet the Souls in the lobby and try their skills in the practice arena. Maps and dungeons are not open yet. V0.0.2 is now released, shaped by the reports you sent us.
+Savior, I am Mephistopheles. V0.0.1 was our first release, shared as it stood in early development. You can meet the Souls in the lobby and try their skills in the practice arena. Maps and dungeons are not open yet. V0.0.2 was then released, shaped by the reports you sent us.
+
+> **Notice (2026-12-28)** · Another is currently in development. Downloads are paused in the meantime, and all V0.0.1 and V0.0.2 files have been taken down from the official releases. We will post on the [guide page](https://evt.everlib.pro/?lang=en) when downloads open again.
 
 ### About the game
 
 Welcome to **Another**, where you and the Souls form a party and journey through Eden. Each Soul brings her own skills and movements into battle. The `evt` project is building those encounters, the lobby, combat, and the dungeons ahead.
 
-In the available V0.0.1 release, you can meet the Souls up close in the lobby, see their reactions, and try their skills in the practice arena. Maps, dungeons, and full battles against enemies are still being prepared. The first public build and the work in progress are described separately below.
+In the V0.0.1 release, you can meet the Souls up close in the lobby, see their reactions, and try their skills in the practice arena. Maps, dungeons, and full battles against enemies are still being prepared. The first public build and the work in progress are described separately below.
 
 On the guide page, the base Mephistopheles model moves between section positions on a full-viewport three.js layer. Drag her or use the arrow keys to move her, and tap briefly for a reaction. Open the `+` button to hear her original Korean voice with translated text. The lossless compressed container restores the original GLB, while three.js renders the lighting and postprocessing.
 
 ### V0.0.1 first release
 
-Released on 2026-09-29 and still available on the [releases page](https://github.com/GarnetRapture/evt_p/releases). This first release runs on Windows 10 or 11 (64-bit) and requires DirectX 12 and an NVIDIA graphics card. It does not run on Linux or macOS.
+Released on 2026-09-29. Its download is paused for now. This first release runs on Windows 10 or 11 (64-bit) and requires DirectX 12 and an NVIDIA graphics card. It does not run on Linux or macOS.
 
 ### Getting started
 
-1. Download the V0.0.2 archive ([Windows](https://github.com/GarnetRapture/evt_p/releases/download/V0.0.2/Another-V0.0.2-windows-x64.zip) · [Linux](https://github.com/GarnetRapture/evt_p/releases/download/V0.0.2/Another-V0.0.2-linux-x64.tar.gz)) and unpack it.
+Downloads are paused for now. These steps are for those who already have the V0.0.2 file.
+
+1. Unpack the V0.0.2 archive (Windows or Linux) you already downloaded.
 2. Run the launcher from the unpacked folder: `ev_launcher.exe` on Windows, `./ev_launcher` on Linux. Linux needs `libSDL3.so.0` and `libcurl.so.4`; on Ubuntu 26.04 you can get them with `sudo apt install libsdl3-0 libcurl4t64`.
 3. On your first run, press **Install** to download about 4.4 GB of game data packs. The launcher downloads only the packs you need and shows the progress.
 4. When installation finishes, press **Start Game**. Choose exclusive fullscreen, borderless or windowed mode in Settings.
@@ -155,21 +165,25 @@ The [landing page roadmap](https://evt.everlib.pro/?lang=en#roadmap) also lists 
 
 救世主您好，我是 Mephistopheles。V0.0.1 是我们在开发初期如实公开的第一个版本。您可以在大厅与精灵见面，也可以在练习场尝试她们的技能；地图和地下城尚未开放。我们已根据大家的反馈发布 V0.0.2。
 
+> **公告（2026-12-28）** · Another 目前正在开发中。开发期间暂停下载，正式发布页面上的 V0.0.1 与 V0.0.2 文件已全部撤下。重新开放时会在[介绍页面](https://evt.everlib.pro)通知大家。
+
 ### 游戏介绍
 
 欢迎来到 **Another**。您将与精灵组成队伍，一同踏上穿行伊甸的旅程。每位精灵都有自己的技能与动作，也会为战斗带来不同的体验。`evt` 项目正在制作这些相遇、大厅、战斗以及今后的地下城。
 
-目前可下载的 V0.0.1 中，您可以在大厅近距离认识精灵、观察她们的反应，并在练习场试用技能。地图、地下城和与敌人的完整战斗仍在准备中。下文将首次公开版本与正在开发的内容分开说明。
+在 V0.0.1 中，您可以在大厅近距离认识精灵、观察她们的反应，并在练习场试用技能。地图、地下城和与敌人的完整战斗仍在准备中。下文将首次公开版本与正在开发的内容分开说明。
 
 在介绍页面中，初始形态的 Mephistopheles 会在覆盖整个浏览器的 three.js 图层上随章节移动并提供指引。您可以拖动角色或用方向键移动，轻触角色会触发反应。打开 `+` 按钮，可以听原版韩语语音并阅读台词。无损压缩容器会还原原始 GLB，光照与后期处理由 three.js 呈现。
 
 ### V0.0.1 首次公开版本
 
-发布于 2026-09-29，仍可在[发布页面](https://github.com/GarnetRapture/evt_p/releases)下载。这个最初版本只能在 Windows 10 或 11（64 位）上运行，需要 DirectX 12 和 NVIDIA 显卡；Linux 与 macOS 暂不支持。
+发布于 2026-09-29，目前暂停下载。这个最初版本只能在 Windows 10 或 11（64 位）上运行，需要 DirectX 12 和 NVIDIA 显卡；Linux 与 macOS 暂不支持。
 
 ### 开始游戏
 
-1. 下载 V0.0.2 压缩包（[Windows](https://github.com/GarnetRapture/evt_p/releases/download/V0.0.2/Another-V0.0.2-windows-x64.zip) · [Linux](https://github.com/GarnetRapture/evt_p/releases/download/V0.0.2/Another-V0.0.2-linux-x64.tar.gz)）并解压。
+目前暂停下载。以下步骤适用于已经下载 V0.0.2 文件的玩家。
+
+1. 解压已下载的 V0.0.2 压缩包（Windows 或 Linux）。
 2. 在解压后的文件夹中运行启动器：Windows 为 `ev_launcher.exe`，Linux 为 `./ev_launcher`。Linux 需要 `libSDL3.so.0` 和 `libcurl.so.4`，在 Ubuntu 26.04 上可用 `sudo apt install libsdl3-0 libcurl4t64` 安装。
 3. 首次运行时，请点击 **설치（安装）** 按钮，下载约 4.4 GB 的游戏数据包。启动器只下载需要的包并显示进度。
 4. 安装完成后，点击 **게임 시작（开始游戏）**。可以在设置中选择独占全屏、无边框或窗口模式。

@@ -3,46 +3,5 @@
     "owner": "GarnetRapture",
     "repo": "evt_p"
   },
-  "releases": [
-    {
-      "version": "V0.0.2",
-      "archives": [
-        {
-          "platform": "windows",
-          "name": "Another-V0.0.2-windows-x64.zip",
-          "bytes": 23655070,
-          "sha256": "056aaec23cbd9ca8667274d90fcd1f73728a83b72aac30ff8058c1a0ef21dfa3",
-          "patch": {
-            "files": 8,
-            "bytes": 28210810
-          }
-        },
-        {
-          "platform": "linux",
-          "name": "Another-V0.0.2-linux-x64.tar.gz",
-          "bytes": 166099388,
-          "sha256": "1986e667f4b243bcfaa60d2446e558e783adee3f710e201d64db7e2885fe0d5e",
-          "patch": {
-            "files": 5,
-            "bytes": 7118318
-          }
-        }
-      ]
-    },
-    {
-      "version": "V0.0.1",
-      "archives": [
-        {
-          "platform": "windows",
-          "name": "Release.zip",
-          "bytes": 21706751,
-          "sha256": "69d9c47747370cf138ce258630a98661855dc778a1f56e689fe7155f35c2e4f3",
-          "patch": {
-            "files": 7,
-            "bytes": 24515245
-          }
-        }
-      ]
-    }
-  ]
+  "releases": []
 }
