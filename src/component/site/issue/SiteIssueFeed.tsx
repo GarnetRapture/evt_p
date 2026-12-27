@@ -6,7 +6,7 @@ import { SITE_ISSUES_URL } from '@evtp/constant/site/issue/SITE_ISSUES_URL';
 import { SITE_ISSUE_PAGE_SIZE } from '@evtp/constant/site/issue/SITE_ISSUE_PAGE_SIZE';
 import { SITE_CLASS_NAME } from '@evtp/constant/ui/class/SITE_CLASS_NAME';
 
-const snapshot: SiteIssueSnapshot = snapshotData;
+const snapshot = snapshotData as SiteIssueSnapshot;
 
 export function SiteIssueFeed(props: SiteSectionProps) {
   const [filter, setFilter] = createSignal<'all' | 'open' | 'closed'>('all');
